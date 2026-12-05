@@ -1,4 +1,4 @@
-### Hi, I'm Zander Qiu (`@amlyczz`) 👋
+### Hi, I'm @amlyczz 👋
 
 Open-source maintainer building reliable AI agent bridges, protocol adapters, and developer tooling.
 
