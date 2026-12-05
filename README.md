@@ -1,6 +1,6 @@
-### Hi, I'm @amlyczz 👋
+### Hi, I'm Zander Qiu (`@amlyczz`) 👋
 
-Open-source maintainer building reliable AI agent bridges, protocol adapters, and developer tooling.
+Open-source maintainer & full-spectrum builder across **AI Agent Infrastructure**, **Programmatic / AI Video Generation Agents** (code-to-video, pixel/motion video, educational explainers, product promos & technical demos), and **2D / 3D Game Development**.
 
 #### Featured Open Source Projects
 
